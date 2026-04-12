@@ -1,5 +1,5 @@
-# 💫 About Me:
-👋 Salut, moi c’est Adama<br>🎓 Étudiant en informatique fondamentale<br>💻 Passionné par la programmation, les systèmes informatiques et la résolution de problèmes complexes<br>🎓 Je suis diplômé d’un DUT en Informatique de l’École Supérieure Polytechnique de Dakar, une formation qui m’a permis d’acquérir de solides compétences en :<br>	•	programmation<br>	•	gestion des systèmes informatiques<br>	•	analyse et résolution de problèmes<br><br>📚 Actuellement, je poursuis une Licence 3 en Informatique Fondamentale à Université Paris Cité (France), avec l’objectif de continuer à apprendre, progresser et contribuer à l’innovation technologique.<br><br>✨ Curieux, motivé et toujours prêt à relever de nouveaux défis techniques.
+#  About Me:
+Salut, moi c’est Adama<br> Étudiant en informatique fondamentale<br>💻 Passionné par la programmation, les systèmes informatiques et la résolution de problèmes complexes<br> Je suis diplômé d’un DUT en Informatique de l’École Supérieure Polytechnique de Dakar, une formation qui m’a permis d’acquérir de solides compétences en :<br>	•	programmation<br>	•	gestion des systèmes informatiques<br>	•	analyse et résolution de problèmes<br><br> Actuellement, je poursuis une Licence 3 en Informatique Fondamentale à Université Paris Cité (France), avec l’objectif de continuer à apprendre, progresser et contribuer à l’innovation technologique.<br><br>✨ Curieux, motivé et toujours prêt à relever de nouveaux défis techniques.
 
 
 ## 🌐 Socials:
