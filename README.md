@@ -8,20 +8,39 @@ Diplômé d’un **DUT en Informatique de l’École Supérieure Polytechnique d
 
 [LinkedIn](https://www.linkedin.com/in/adama-thiam-1186602b4/) · [Me contacter](mailto:adamathiampro@yahoo.com)
 
-## Projet à découvrir
+## Mes projets
 
-### [CRON-JOB — Planificateur de tâches en C](https://github.com/kancou77/CRON-JOB)
+Du jeu graphique à la programmation système, en passant par la logique et les réseaux : voici une sélection de mes projets réalisés en équipe. Chaque dépôt présente le fonctionnement, les instructions de lancement et les auteurs.
 
-Un projet collectif de programmation système qui reprend les principes de cron : un client en ligne de commande communique avec un démon pour créer, planifier et suivre des tâches.
+### [Liquid Wars — Jeu de stratégie](https://github.com/kancou77/Liquid-Wars-Game)
 
-- **Architecture** : client, démon et ordonnanceur dans des processus distincts.
-- **Communication** : tubes nommés (FIFO) et protocole binaire.
-- **Exécution** : commandes simples, séquences, pipelines et conditions.
-- **Suivi** : sorties standard, erreurs et historique des codes de retour.
+Une armée de particules à guider pour encercler et convertir les unités adverses. Duel local ou partie contre trois bots, avec cartes aléatoires et déplacements par champs de distances.
+
+**Java 21 · JavaFX · BFS · Multithreading · Maven · JUnit**
+
+### [CRON-JOB — Planificateur de tâches](https://github.com/kancou77/CRON-JOB)
+
+Un client en ligne de commande et un démon pour créer, planifier et suivre des tâches. Le projet combine processus Unix, tubes nommés, protocole binaire et composition de commandes.
 
 **C · Processus Unix · IPC · Sérialisation · Make**
 
-[Explorer le code et les exemples →](https://github.com/kancou77/CRON-JOB#readme)
+### [DPLL OCaml — Solveur SAT](https://github.com/kancou77/DPLL_OCAML)
+
+Un solveur de satisfiabilité propositionnelle qui lit des formules DIMACS CNF et recherche une interprétation satisfaisante. Il met en pratique la récursivité, la propagation unitaire et les heuristiques de branchement.
+
+**OCaml · DPLL · Logique propositionnelle · Dune**
+
+### [Matrix Storage — Calcul matriciel](https://github.com/kancou77/Matrix_Storage)
+
+Une bibliothèque modulaire pour allouer, lire, écrire, additionner et multiplier des matrices d’entiers. Le projet met l’accent sur la propriété de la mémoire, les contrôles d’erreur et les tests.
+
+**C11 · Allocation dynamique · Make · Valgrind · GitHub Actions**
+
+### [TP Réseau — Relais TCP et UDP](https://github.com/kancou77/TP-RESEAU)
+
+Deux serveurs relais pour étudier la circulation d’un message entre plusieurs machines. Le dépôt contient les composants `s1` et `s3` et explique leur rôle dans la chaîne TCP/UDP.
+
+**C · Sockets IPv4 · TCP · UDP**
 
 ## Technologies
 
