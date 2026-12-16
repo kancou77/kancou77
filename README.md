@@ -59,4 +59,4 @@ Deux serveurs relais pour étudier la circulation d’un message entre plusieurs
 
 ## Échanger
 
-Retrouve-moi sur [LinkedIn](https://www.linkedin.com/in/adama-thiam-1186602b4/) ou écris-moi à **[adamathiampro@yahoo.com](mailto:adamathiampro@yahoo.com)**.
+Retrouve-moi sur [LinkedIn](https://www.linkedin.com/in/adama-thiam-1186602b4/) ou écris-moi à **[adamathmpro@gmail.com](mailto:adamathmpro@gmail.com)**.
