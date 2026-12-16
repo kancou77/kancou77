@@ -1,10 +1,10 @@
 # Salut, moi c’est Adama 👋
 
-### Informatique fondamentale · Programmation · Systèmes
+### STI à l’INSA Centre Val de Loire · Systèmes · Réseaux · Algorithmique
 
 Je m’intéresse à la façon dont les logiciels fonctionnent, de la logique d’un programme à son exécution par le système. Mes projets me permettent de mettre en pratique la programmation, l’algorithmique et la résolution de problèmes.
 
-Diplômé d’un **DUT en Informatique de l’École Supérieure Polytechnique de Dakar**, je poursuis une **Licence 3 en Informatique fondamentale à Université Paris Cité**.
+Après un **DUT en Informatique à l’École Supérieure Polytechnique de Dakar** et une **licence en Informatique fondamentale à Université Paris Cité**, je poursuis désormais ma formation en **STI à l’INSA Centre Val de Loire**.
 
 [LinkedIn](https://www.linkedin.com/in/adama-thiam-1186602b4/) · [Me contacter](mailto:adamathiampro@yahoo.com)
 
